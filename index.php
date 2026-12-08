@@ -136,33 +136,33 @@
         <!-- Menu section part end -->
 
         <!-- Testimonials section part start -->
-        <!-- <section id="Testimonials">
+        <section id="Testimonials">
             <h2 class="section-title">Testimonials</h2>
             <div class="slider">
                 <div class="slides">
                     <div class="slide">
-                        <img src="styles/image/Katha.js" alt="Anthony Thompson">
-                        <h3>Md.Tajuddin</h3>
+                        <img src="styles\images\KathaMam.jpg" alt="Anthony Thompson">
+                        <h3>Ms. Shimul Dey Katha</h3>
                         <p>"Best decaf I've tried! Smooth and <br>flavorful. Arrived promptly."</p>
                     </div>
                     <div class="slide">
-                        <img src="styles/images/user-2.jpg" alt="Sarah Johnson">
-                        <h3>Sarah Johnson</h3>
+                        <img src="styles/images/Tajuddin.jpg" alt="Sarah Johnson">
+                        <h3>Md. Tajuddin</h3>
                         <p>"Loved the French roast. Perfectly <br>balanced and rich. Will order again!"</p>
                     </div>
                     <div class="slide">
-                        <img src="styles/images/user-3.jpg" alt="James Wilson">
-                        <h3>James Wilson</h3>
+                        <img src="styles/images/Rupom.jpg" alt="James Wilson">
+                        <h3>Md. Shahariyar Ahamed</h3>
                         <p>"Great espresso blend! Smooth and bold <br>flavor. Fast shipping too!"</p>
                     </div>
                     <div class="slide">
-                        <img src="styles/images/user-4.jpg" alt="Emily Davis">
-                        <h3>Emily Davis</h3>
+                        <img src="styles/images/Moshiur.jpg" alt="Emily Davis">
+                        <h3>Md. Moshiur Rahman</h3>
                         <p>"Amazing aroma and taste. Best <br>coffee I've ever had!"</p>
                     </div>
                     <div class="slide">
-                        <img src="styles/images/user-5.jpg" alt="Michael Lee">
-                        <h3>Michael Lee</h3>
+                        <img src="styles/images/Nahidul.jpg" alt="Michael Lee">
+                        <h3>Md. Nahidul Islam Tito</h3>
                         <p>"Superb quality and fast delivery. <br>Highly recommend!"</p>
                     </div>
                 </div>
@@ -176,9 +176,9 @@
                     <span class="dot" data-index="2"></span>
                 </div>
             </div>
-        </section> -->
+        </section>
 
-        <section>
+        <!-- <section>
             <h2 class="section-title">Testimonials</h2>
             <div class="slider">
                 <div class="slides">
@@ -218,7 +218,7 @@
                     <span class="dot" data-index="2"></span>
                 </div>
             </div>
-        </section>
+        </section> -->
 
 
         <!-- Testimonials section part end -->

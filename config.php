@@ -11,8 +11,8 @@ if ($conn->connect_error) {
 }
 ?>
 
-
-<!-- CREATE DATABASE login_system;
+<!-- 
+CREATE DATABASE login_system;
 USE login_system;
 
 CREATE TABLE users (
